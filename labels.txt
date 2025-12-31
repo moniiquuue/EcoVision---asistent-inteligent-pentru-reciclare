@@ -1,0 +1,4 @@
+hartie
+metal
+plastic
+sticla
